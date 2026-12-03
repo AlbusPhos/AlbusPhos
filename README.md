@@ -20,10 +20,10 @@
 <!-- 核心统计卡片 -->
 <p>
   <a href="https://github.com/AlbusPhos">
-    <img height="150" src="https://github-readme-stats-one-bice.vercel.app/api?username=AlbusPhos&show_icons=true&include_all_commits=true&count_private=false&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&theme=transparent&title_color=cba6f7&text_color=cdd6f4&icon_color=89b4fa&border_color=313244" alt="GitHub Stats" />
+    <img height="150" src="https://github-readme-stats-one-bice.vercel.app/api?username=AlbusPhos&show_icons=true&include_all_commits=true&count_private=false&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&theme=transparent&title_color=cba6f7&text_color=cdd6f4&icon_color=89b4fa" alt="GitHub Stats" />
   </a>
   <a href="https://github.com/AlbusPhos">
-    <img height="150" src="https://streak-stats.demolab.com?user=AlbusPhos&theme=transparent&ring=cba6f7&fire=f38ba8&currStreakLabel=cba6f7&sideLabels=a6adc8&currStreakNum=cdd6f4&sideNums=cdd6f4&dates=a6adc8&border_color=313244" alt="GitHub Streak" />
+    <img height="150" src="https://streak-stats.demolab.com?user=AlbusPhos&theme=transparent&ring=cba6f7&fire=f38ba8&currStreakLabel=cba6f7&sideLabels=a6adc8&currStreakNum=cdd6f4&sideNums=cdd6f4&dates=a6adc8" alt="GitHub Streak" />
   </a>
 </p>
 
