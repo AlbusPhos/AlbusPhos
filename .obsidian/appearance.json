@@ -1,4 +1,5 @@
 {
   "cssTheme": "Obsidianite",
-  "nativeMenus": false
+  "nativeMenus": false,
+  "showRibbon": true
 }
